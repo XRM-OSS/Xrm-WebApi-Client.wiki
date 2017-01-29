@@ -26,7 +26,7 @@ WebApiClient.Execute(request)
 ```
 # [PublishXml](https://msdn.microsoft.com/en-us/library/mt593076.aspx)
 ```JavaScript
-var xml = "<importexportxml><entities><entity>" + XrmTranslator.GetEntity().toLowerCase() + "</entity></entities></importexportxml>";
+var xml = "<importexportxml><entities><entity>account</entity></entities></importexportxml>";
 
 var request = WebApiClient.Requests.AddToQueueRequest
     .with({
