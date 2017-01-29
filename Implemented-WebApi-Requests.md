@@ -28,7 +28,7 @@ WebApiClient.Execute(request)
 ```JavaScript
 var xml = "<importexportxml><entities><entity>account</entity></entities></importexportxml>";
 
-var request = WebApiClient.Requests.AddToQueueRequest
+var request = WebApiClient.Requests.PublishXmlRequest
     .with({
         payload: {
             ParameterXml: xml
