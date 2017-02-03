@@ -63,6 +63,26 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
+# [SendEmailRequest](https://msdn.microsoft.com/en-us/library/mt608061.aspx)
+```JavaScript
+// Execute from console when on a draft email form
+var request = WebApiClient.Requests.SendEmailRequest
+    .with({
+        entityId: frames[0].Xrm.Page.data.entity.getId(),
+        payload: {
+            IssueSend: true
+        }
+    });
+
+WebApiClient.Execute(request)
+.then(function(response){
+        // Process response
+    })
+    .catch(function(error) {
+        // Handle error
+    });
+```
+
 # [SetLocLabelsRequest](https://msdn.microsoft.com/en-us/library/mt607609.aspx)
 ```JavaScript
 var viewId = "31089fd8-596a-47be-9c9c-3ff82c7a8f8c";
