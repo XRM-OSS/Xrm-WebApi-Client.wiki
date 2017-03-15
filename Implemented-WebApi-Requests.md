@@ -6,122 +6,122 @@ At this point of time, the following requests are implemented and can be execute
 
 # Functions
 
-##[CalculateRollupField](https://msdn.microsoft.com/en-us/library/mt718083.aspx)
+## [CalculateRollupField](https://msdn.microsoft.com/en-us/library/mt718083.aspx)
 Calculates the value of a rollup attribute. 
-##[CalculateTotalTimeIncident](https://msdn.microsoft.com/en-us/library/mt593054.aspx)
+## [CalculateTotalTimeIncident](https://msdn.microsoft.com/en-us/library/mt593054.aspx)
 Calculates the total time, in minutes, that you used while you worked on an incident (case). 
-##[CheckIncomingEmail](https://msdn.microsoft.com/en-us/library/mt683529.aspx)
+## [CheckIncomingEmail](https://msdn.microsoft.com/en-us/library/mt683529.aspx)
 Check whether the incoming email message is relevant to the Microsoft Dynamics 365 system. 
-##[CheckPromoteEmail](https://msdn.microsoft.com/en-us/library/mt593013.aspx)
+## [CheckPromoteEmail](https://msdn.microsoft.com/en-us/library/mt593013.aspx)
 Contains the data that is needed to check whether the incoming email message should be promoted to the Microsoft Dynamics 365 system. 
-##[DownloadReportDefinition](https://msdn.microsoft.com/en-us/library/mt607800.aspx)
+## [DownloadReportDefinition](https://msdn.microsoft.com/en-us/library/mt607800.aspx)
 Downloads a report definition. 
-##[ExpandCalendar](https://msdn.microsoft.com/en-us/library/mt607824.aspx)
+## [ExpandCalendar](https://msdn.microsoft.com/en-us/library/mt607824.aspx)
 Converts the calendar rules to an array of available time blocks for the specified period. 
-##[ExportFieldTranslation](https://msdn.microsoft.com/en-us/library/mt593047.aspx)
+## [ExportFieldTranslation](https://msdn.microsoft.com/en-us/library/mt593047.aspx)
 Exports localizable fields values to a compressed file. 
-##[FetchXmlToQueryExpression](https://msdn.microsoft.com/en-us/library/mt491169.aspx)
+## [FetchXmlToQueryExpression](https://msdn.microsoft.com/en-us/library/mt491169.aspx)
 Converts a query in FetchXML to a QueryExpression. 
-##[FindParentResourceGroup](https://msdn.microsoft.com/en-us/library/mt683530.aspx)
+## [FindParentResourceGroup](https://msdn.microsoft.com/en-us/library/mt683530.aspx)
 Finds a parent resource group (scheduling group) for the specified resource groups (scheduling groups).
-##[GetAllTimeZonesWithDisplayName](https://msdn.microsoft.com/en-us/library/mt593004.aspx)
+## [GetAllTimeZonesWithDisplayName](https://msdn.microsoft.com/en-us/library/mt593004.aspx)
 Retrieves all the time zone definitions for the specified locale and to return only the display name attribute. 
-##[GetDefaultPriceLevel](https://msdn.microsoft.com/en-us/library/mt608119.aspx)
+## [GetDefaultPriceLevel](https://msdn.microsoft.com/en-us/library/mt608119.aspx)
 Retrieves the default price level (price list) for the current user based on the user’s territory relationship with the price level. 
-##[GetDistinctValuesImportFile](https://msdn.microsoft.com/en-us/library/mt622422.aspx)
+## [GetDistinctValuesImportFile](https://msdn.microsoft.com/en-us/library/mt622422.aspx)
 Retrieves distinct values from the parse table for a column in the source file that contains list values. 
-##[GetHeaderColumnsImportFile](https://msdn.microsoft.com/en-us/library/mt622408.aspx)
+## [GetHeaderColumnsImportFile](https://msdn.microsoft.com/en-us/library/mt622408.aspx)
 Retrieves the source-file column headings; or retrieve the system-generated column headings if the source file does not contain column headings. 
-##[GetQuantityDecimal](https://msdn.microsoft.com/en-us/library/mt683531.aspx)
+## [GetQuantityDecimal](https://msdn.microsoft.com/en-us/library/mt683531.aspx)
 Gets the quantity decimal value of a product for the specified entity in the target. 
-##[GetReportHistoryLimit](https://msdn.microsoft.com/en-us/library/mt607697.aspx)
+## [GetReportHistoryLimit](https://msdn.microsoft.com/en-us/library/mt607697.aspx)
 Retrieves the history limit for a report. 
-##[GetTimeZoneCodeByLocalizedName](https://msdn.microsoft.com/en-us/library/mt607644.aspx)
+## [GetTimeZoneCodeByLocalizedName](https://msdn.microsoft.com/en-us/library/mt607644.aspx)
 Retrieves the time zone code for the specified localized time zone name. 
-##[GetValidManyToMany](https://msdn.microsoft.com/en-us/library/mt608131.aspx)
+## [GetValidManyToMany](https://msdn.microsoft.com/en-us/library/mt608131.aspx)
 Retrieves a list of all the entities that can participate in a Many-to-Many entity relationship. 
-##[GetValidReferencedEntities](https://msdn.microsoft.com/en-us/library/mt608031.aspx)
+## [GetValidReferencedEntities](https://msdn.microsoft.com/en-us/library/mt608031.aspx)
 Retrieves a list of entity logical names that are valid as the primary entity (one) from the specified entity in a one-to-many relationship. 
-##[GetValidReferencingEntities](https://msdn.microsoft.com/en-us/library/mt592992.aspx)
+## [GetValidReferencingEntities](https://msdn.microsoft.com/en-us/library/mt592992.aspx)
 Retrieves the set of entities that are valid as the related entity (many) to the specified entity in a one-to-many relationship. 
-##[IncrementKnowledgeArticleViewCount](https://msdn.microsoft.com/en-us/library/mt683532.aspx)
+## [IncrementKnowledgeArticleViewCount](https://msdn.microsoft.com/en-us/library/mt683532.aspx)
 Increments the per day view count of a knowledge article record.
-##[InitializeFrom](https://msdn.microsoft.com/en-us/library/mt683533.aspx)
+## [InitializeFrom](https://msdn.microsoft.com/en-us/library/mt683533.aspx)
 Initializes a new record from an existing record.
-##[IsComponentCustomizable](https://msdn.microsoft.com/en-us/library/mt607606.aspx)
+## [IsComponentCustomizable](https://msdn.microsoft.com/en-us/library/mt607606.aspx)
 Determines whether a solution component is customizable. 
-##[IsDataEncryptionActive](https://msdn.microsoft.com/en-us/library/mt607678.aspx)
+## [IsDataEncryptionActive](https://msdn.microsoft.com/en-us/library/mt607678.aspx)
 Determines whether data encryption is currently running (active or inactive). 
-##[IsValidStateTransition](https://msdn.microsoft.com/en-us/library/mt683534.aspx)
+## [IsValidStateTransition](https://msdn.microsoft.com/en-us/library/mt683534.aspx)
 Validates the state transition.
-##[QueryMultipleSchedules](https://msdn.microsoft.com/en-us/library/mt683535.aspx)
+## [QueryMultipleSchedules](https://msdn.microsoft.com/en-us/library/mt683535.aspx)
 Searches multiple resources for available time block that matches the specified parameters.
-##[QuerySchedule](https://msdn.microsoft.com/en-us/library/mt608100.aspx)
+## [QuerySchedule](https://msdn.microsoft.com/en-us/library/mt608100.aspx)
 Searches the specified resource for an available time block that matches the specified parameters. 
-##[RetrieveAbsoluteAndSiteCollectionUrl](https://msdn.microsoft.com/en-us/library/mt622429.aspx)
+## [RetrieveAbsoluteAndSiteCollectionUrl](https://msdn.microsoft.com/en-us/library/mt622429.aspx)
 Retrieves the absolute URL and the site collection URL for a SharePoint location record in Microsoft Dynamics 365. 
-##[RetrieveActivePath](https://msdn.microsoft.com/en-us/library/mt491171.aspx)
+## [RetrieveActivePath](https://msdn.microsoft.com/en-us/library/mt491171.aspx)
 TODO: RetrieveActivePath Function Description (No Joke, MS description)
-##[RetrieveAllChildUsersSystemUser](https://msdn.microsoft.com/en-us/library/mt607682.aspx)
+## [RetrieveAllChildUsersSystemUser](https://msdn.microsoft.com/en-us/library/mt607682.aspx)
 Retrieves the collection of users that report to the specified system user (user). 
-##[RetrieveAllEntities](https://msdn.microsoft.com/en-us/library/mt683536.aspx)
+## [RetrieveAllEntities](https://msdn.microsoft.com/en-us/library/mt683536.aspx)
 Retrieves metadata information about all the entities. 
-##[RetrieveApplicationRibbon](https://msdn.microsoft.com/en-us/library/mt607503.aspx)
+## [RetrieveApplicationRibbon](https://msdn.microsoft.com/en-us/library/mt607503.aspx)
 Retrieve the data that defines the content and behavior of the application ribbon. 
-##[RetrieveAuditPartitionList](https://msdn.microsoft.com/en-us/library/mt593106.aspx)
+## [RetrieveAuditPartitionList](https://msdn.microsoft.com/en-us/library/mt593106.aspx)
 Retrieves the list of database partitions that are used to store audited history data. 
-##[RetrieveAvailableLanguages](https://msdn.microsoft.com/en-us/library/mt607635.aspx)
+## [RetrieveAvailableLanguages](https://msdn.microsoft.com/en-us/library/mt607635.aspx)
 Retrieves the list of language packs that are installed and enabled on the server. 
-##[RetrieveBusinessHierarchyBusinessUnit](https://msdn.microsoft.com/en-us/library/mt607489.aspx)
+## [RetrieveBusinessHierarchyBusinessUnit](https://msdn.microsoft.com/en-us/library/mt607489.aspx)
 Retrieves all business units from the business unit hierarchy. 
-##[RetrieveByGroupResource](https://msdn.microsoft.com/en-us/library/mt607979.aspx)
+## [RetrieveByGroupResource](https://msdn.microsoft.com/en-us/library/mt607979.aspx)
 Retrieves all resources that are related to the specified resource group 
-##[RetrieveByResourceResourceGroup](https://msdn.microsoft.com/en-us/library/mt607881.aspx)
+## [RetrieveByResourceResourceGroup](https://msdn.microsoft.com/en-us/library/mt607881.aspx)
 Retrieves the resource groups (scheduling groups) that contain the specified resource. 
-##[RetrieveByResourcesService](https://msdn.microsoft.com/en-us/library/mt491172.aspx)
+## [RetrieveByResourcesService](https://msdn.microsoft.com/en-us/library/mt491172.aspx)
 Retrieve the collection of services that are related to the specified set of resources.
-##[RetrieveByTopIncidentProductKbArticle](https://msdn.microsoft.com/en-us/library/mt607560.aspx)
+## [RetrieveByTopIncidentProductKbArticle](https://msdn.microsoft.com/en-us/library/mt607560.aspx)
 Retrieves the top-ten articles about a specified product from the knowledge base of articles for the organization 
-##[RetrieveByTopIncidentSubjectKbArticle](https://msdn.microsoft.com/en-us/library/mt608058.aspx)
+## [RetrieveByTopIncidentSubjectKbArticle](https://msdn.microsoft.com/en-us/library/mt608058.aspx)
 Retrieves the top-ten articles about a specified subject from the knowledge base of articles for your organization. 
-##[RetrieveCurrentOrganization](https://msdn.microsoft.com/en-us/library/mt608120.aspx)
+## [RetrieveCurrentOrganization](https://msdn.microsoft.com/en-us/library/mt608120.aspx)
 Retrieve information about the current organization. 
-##[RetrieveDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608110.aspx)
+## [RetrieveDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608110.aspx)
 Retrieves the data encryption key value. 
-##[RetrieveDependenciesForDelete](https://msdn.microsoft.com/en-us/library/mt607985.aspx)
+## [RetrieveDependenciesForDelete](https://msdn.microsoft.com/en-us/library/mt607985.aspx)
 Retrieves a collection of dependency records that describe any solution components that would prevent a solution component from being deleted. 
-##[RetrieveDependenciesForUninstall](https://msdn.microsoft.com/en-us/library/mt607791.aspx)
+## [RetrieveDependenciesForUninstall](https://msdn.microsoft.com/en-us/library/mt607791.aspx)
 Retrieves a list of the solution component dependencies that can prevent you from uninstalling a managed solution. 
-##[RetrieveDependentComponents](https://msdn.microsoft.com/en-us/library/mt593045.aspx)
+## [RetrieveDependentComponents](https://msdn.microsoft.com/en-us/library/mt593045.aspx)
 Retrieves a list dependencies for solution components that directly depend on a solution component. 
-##[RetrieveDeploymentLicenseType](https://msdn.microsoft.com/en-us/library/mt593056.aspx)
+## [RetrieveDeploymentLicenseType](https://msdn.microsoft.com/en-us/library/mt593056.aspx)
 Retrieves the type of license for a deployment of Microsoft Dynamics 365. 
-##[RetrieveDeprovisionedLanguages](https://msdn.microsoft.com/en-us/library/mt607656.aspx)
+## [RetrieveDeprovisionedLanguages](https://msdn.microsoft.com/en-us/library/mt607656.aspx)
 Retrieves a list of language packs that are installed on the server that have been disabled. 
-##[RetrieveDuplicates](https://msdn.microsoft.com/en-us/library/mt683537.aspx)
+## [RetrieveDuplicates](https://msdn.microsoft.com/en-us/library/mt683537.aspx)
 Detects and retrieves duplicates for a specified record.
-##[RetrieveEntityChanges](https://msdn.microsoft.com/en-us/library/mt491170.aspx)
+## [RetrieveEntityChanges](https://msdn.microsoft.com/en-us/library/mt491170.aspx)
 Retrieve the changes for an entity. 
-##[RetrieveEntityRibbon](https://msdn.microsoft.com/en-us/library/mt607698.aspx)
+## [RetrieveEntityRibbon](https://msdn.microsoft.com/en-us/library/mt607698.aspx)
 Retrieves ribbon definitions for an entity. 
-##[RetrieveExchangeAppointments](https://msdn.microsoft.com/en-us/library/mt491173.aspx)
+## [RetrieveExchangeAppointments](https://msdn.microsoft.com/en-us/library/mt491173.aspx)
 Retrieves the appointments for the current user for a specific date range from the exchange web service. 
-##[RetrieveExchangeRate](https://msdn.microsoft.com/en-us/library/mt607795.aspx)
+## [RetrieveExchangeRate](https://msdn.microsoft.com/en-us/library/mt607795.aspx)
 Retrieves the exchange rate. 
-##[RetrieveFilteredForms](https://msdn.microsoft.com/en-us/library/mt491174.aspx)
+## [RetrieveFilteredForms](https://msdn.microsoft.com/en-us/library/mt491174.aspx)
 Retrieves the entity forms that are available for a specified user. 
-##[RetrieveFormattedImportJobResults](https://msdn.microsoft.com/en-us/library/mt607487.aspx)
+## [RetrieveFormattedImportJobResults](https://msdn.microsoft.com/en-us/library/mt607487.aspx)
 Retrieves the formatted results from an import job. 
-##[RetrieveInstalledLanguagePacks](https://msdn.microsoft.com/en-us/library/mt607696.aspx)
+## [RetrieveInstalledLanguagePacks](https://msdn.microsoft.com/en-us/library/mt607696.aspx)
 Retrieves the list of language packs that are installed on the server. 
-##[RetrieveInstalledLanguagePackVersion](https://msdn.microsoft.com/en-us/library/mt608102.aspx)
+## [RetrieveInstalledLanguagePackVersion](https://msdn.microsoft.com/en-us/library/mt608102.aspx)
 Retrieves the version of an installed language pack. 
-##[RetrieveLicenseInfo](https://msdn.microsoft.com/en-us/library/mt607844.aspx)
+## [RetrieveLicenseInfo](https://msdn.microsoft.com/en-us/library/mt607844.aspx)
 Retrieves the number of used and available licenses for a deployment of Microsoft Dynamics 365. 
-##[RetrieveLocLabels](https://msdn.microsoft.com/en-us/library/mt683538.aspx)
+## [RetrieveLocLabels](https://msdn.microsoft.com/en-us/library/mt683538.aspx)
 Retrieves localized labels for a limited set of entity attributes.
 
-###Example
+## #Example
 ```JavaScript
 var viewId = "31089fd8-596a-47be-9c9c-3ff82c7a8f8c";
 var request = WebApiClient.Requests.RetrieveLocLabelsRequest
@@ -141,74 +141,74 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
-##[RetrieveMailboxTrackingFolders](https://msdn.microsoft.com/en-us/library/mt592988.aspx)
+## [RetrieveMailboxTrackingFolders](https://msdn.microsoft.com/en-us/library/mt592988.aspx)
 Retrieves folder-level tracking rules for a mailbox. 
-##[RetrieveMembersBulkOperation](https://msdn.microsoft.com/en-us/library/mt622412.aspx)
+## [RetrieveMembersBulkOperation](https://msdn.microsoft.com/en-us/library/mt622412.aspx)
 Retrieves the members of a bulk operation. 
-##[RetrieveMissingComponents](https://msdn.microsoft.com/en-us/library/mt607580.aspx)
+## [RetrieveMissingComponents](https://msdn.microsoft.com/en-us/library/mt607580.aspx)
 Retrieves a list of missing components in the target organization. 
-##[RetrieveMissingDependencies](https://msdn.microsoft.com/en-us/library/mt607972.aspx)
+## [RetrieveMissingDependencies](https://msdn.microsoft.com/en-us/library/mt607972.aspx)
 Retrieves any required solution components that are not included in the solution. 
-##[RetrieveOrganizationResources](https://msdn.microsoft.com/en-us/library/mt607527.aspx)
+## [RetrieveOrganizationResources](https://msdn.microsoft.com/en-us/library/mt607527.aspx)
 Retrieves the resources that are used by an organization. 
-##[RetrieveParentGroupsResourceGroup](https://msdn.microsoft.com/en-us/library/mt607818.aspx)
+## [RetrieveParentGroupsResourceGroup](https://msdn.microsoft.com/en-us/library/mt607818.aspx)
 Retrieves the collection of the parent resource groups of the specified resource group (scheduling group). 
-##[RetrieveParsedDataImportFile](https://msdn.microsoft.com/en-us/library/mt607594.aspx)
+## [RetrieveParsedDataImportFile](https://msdn.microsoft.com/en-us/library/mt607594.aspx)
 Retrieves the data from the parse table.
-##[RetrievePersonalWall](https://msdn.microsoft.com/en-us/library/mt607613.aspx)
+## [RetrievePersonalWall](https://msdn.microsoft.com/en-us/library/mt607613.aspx)
 Retrieves pages of posts, including comments for each post, for all records that the calling user is following. 
-##[RetrievePrincipalAccess](https://msdn.microsoft.com/en-us/library/mt683539.aspx)
+## [RetrievePrincipalAccess](https://msdn.microsoft.com/en-us/library/mt683539.aspx)
 Retrieves the access rights of the specified security principal (team or user) to the specified record.
-##[RetrievePrincipalAttributePrivileges](https://msdn.microsoft.com/en-us/library/mt607755.aspx)
+## [RetrievePrincipalAttributePrivileges](https://msdn.microsoft.com/en-us/library/mt607755.aspx)
 Retrieves all the secured attribute privileges a user or team has through direct or indirect (through team membership) associations with the FieldSecurityProfile entity. 
-##[RetrievePrincipalSyncAttributeMappings](https://msdn.microsoft.com/en-us/library/mt593098.aspx)
+## [RetrievePrincipalSyncAttributeMappings](https://msdn.microsoft.com/en-us/library/mt593098.aspx)
 For internal use only.
-##[RetrievePrivilegeSet](https://msdn.microsoft.com/en-us/library/mt622426.aspx)
+## [RetrievePrivilegeSet](https://msdn.microsoft.com/en-us/library/mt622426.aspx)
 Retrieves the set of privileges defined in the system. 
-##[RetrieveProcessInstances](https://msdn.microsoft.com/en-us/library/mt491175.aspx)
+## [RetrieveProcessInstances](https://msdn.microsoft.com/en-us/library/mt491175.aspx)
 TODO: RetrieveProcessInstances Function Description (By MS)
-##[RetrieveProductProperties](https://msdn.microsoft.com/en-us/library/mt607701.aspx)
+## [RetrieveProductProperties](https://msdn.microsoft.com/en-us/library/mt607701.aspx)
 Retrieve all the property instances (dynamic property instances) for a product added to an opportunity, quote, order, or invoice. 
-##[RetrieveProvisionedLanguagePackVersion](https://msdn.microsoft.com/en-us/library/mt593074.aspx)
+## [RetrieveProvisionedLanguagePackVersion](https://msdn.microsoft.com/en-us/library/mt593074.aspx)
 Retrieves the version of a provisioned language pack. 
-##[RetrieveProvisionedLanguages](https://msdn.microsoft.com/en-us/library/mt607900.aspx)
+## [RetrieveProvisionedLanguages](https://msdn.microsoft.com/en-us/library/mt607900.aspx)
 Retrieves the list of provisioned languages. 
-##[RetrieveRecordWall](https://msdn.microsoft.com/en-us/library/mt683540.aspx)
+## [RetrieveRecordWall](https://msdn.microsoft.com/en-us/library/mt683540.aspx)
 Retrieves pages of posts, including comments for each post, for a specified record. 
-##[RetrieveRequiredComponents](https://msdn.microsoft.com/en-us/library/mt607927.aspx)
+## [RetrieveRequiredComponents](https://msdn.microsoft.com/en-us/library/mt607927.aspx)
 Retrieves a collection of solution components that are required for a solution component. 
-##[RetrieveRolePrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607997.aspx)
+## [RetrieveRolePrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607997.aspx)
 Retrieves the privileges that are assigned to the specified role. 
-##[RetrieveSubGroupsResourceGroup](https://msdn.microsoft.com/en-us/library/mt607604.aspx)
+## [RetrieveSubGroupsResourceGroup](https://msdn.microsoft.com/en-us/library/mt607604.aspx)
 Retrieves the collection of child resource groups from the specified resource group. 
-##[RetrieveTeamPrivileges](https://msdn.microsoft.com/en-us/library/mt608036.aspx)
+## [RetrieveTeamPrivileges](https://msdn.microsoft.com/en-us/library/mt608036.aspx)
 Retrieves the privileges for a team. 
-##[RetrieveTimestamp](https://msdn.microsoft.com/en-us/library/mt607518.aspx)
+## [RetrieveTimestamp](https://msdn.microsoft.com/en-us/library/mt607518.aspx)
 Retrieves a time stamp for the metadata. 
-##[RetrieveUnpublishedMultiple](https://msdn.microsoft.com/en-us/library/mt683541.aspx)
+## [RetrieveUnpublishedMultiple](https://msdn.microsoft.com/en-us/library/mt683541.aspx)
 Retrieves a collection of unpublished organization-owned records that satisfy the specified query criteria. 
-##[RetrieveUserPrivileges](https://msdn.microsoft.com/en-us/library/mt607996.aspx)
+## [RetrieveUserPrivileges](https://msdn.microsoft.com/en-us/library/mt607996.aspx)
 Retrieves the privileges a system user (user) has through his or her roles in the specified business unit. 
-##[RetrieveUserQueues](https://msdn.microsoft.com/en-us/library/mt607579.aspx)
+## [RetrieveUserQueues](https://msdn.microsoft.com/en-us/library/mt607579.aspx)
 Retrieves all private queues of a specified user and optionally all public queues. 
-##[RetrieveVersion](https://msdn.microsoft.com/en-us/library/mt593041.aspx)
+## [RetrieveVersion](https://msdn.microsoft.com/en-us/library/mt593041.aspx)
 Retrieves the version number of the Microsoft Dynamics 365 Server. 
-##[Rollup](https://msdn.microsoft.com/en-us/library/mt491176.aspx)
+## [Rollup](https://msdn.microsoft.com/en-us/library/mt491176.aspx)
 Retrieves all the entity records that are related to the specified record. 
-##[Search](https://msdn.microsoft.com/en-us/library/mt608029.aspx)
+## [Search](https://msdn.microsoft.com/en-us/library/mt608029.aspx)
 Searches for available time slots that fulfill the specified appointment request. 
-##[SearchByBodyKbArticle](https://msdn.microsoft.com/en-us/library/mt683542.aspx)
+## [SearchByBodyKbArticle](https://msdn.microsoft.com/en-us/library/mt683542.aspx)
 Searches for knowledge base articles that contain the specified body text.
-##[SearchByKeywordsKbArticle](https://msdn.microsoft.com/en-us/library/mt683543.aspx)
+## [SearchByKeywordsKbArticle](https://msdn.microsoft.com/en-us/library/mt683543.aspx)
 Searches for knowledge base articles that contain the specified keywords.
-##[SearchByTitleKbArticle](https://msdn.microsoft.com/en-us/library/mt683544.aspx)
+## [SearchByTitleKbArticle](https://msdn.microsoft.com/en-us/library/mt683544.aspx)
 Searches for knowledge base articles that contain the specified title. 
-##[ValidateRecurrenceRule](https://msdn.microsoft.com/en-us/library/mt683545.aspx)
+## [ValidateRecurrenceRule](https://msdn.microsoft.com/en-us/library/mt683545.aspx)
 Validates a rule for a recurring appointment. 
-##[WhoAmI](https://msdn.microsoft.com/en-us/library/mt607925.aspx)
+## [WhoAmI](https://msdn.microsoft.com/en-us/library/mt607925.aspx)
 Retrieves the system user ID for the currently logged on user or the user under whose context the code is running. 
 
-###Example
+## #Example
 ```JavaScript
 var request = WebApiClient.Requests.WhoAmIRequest;
 
@@ -223,28 +223,28 @@ WebApiClient.Execute(request)
 
 # Actions
 
-##[AddItemCampaign](https://msdn.microsoft.com/en-us/library/mt607569.aspx)
+## [AddItemCampaign](https://msdn.microsoft.com/en-us/library/mt607569.aspx)
 Adds an item to a campaign.
-##[AddItemCampaignActivity](https://msdn.microsoft.com/en-us/library/mt607559.aspx)
+## [AddItemCampaignActivity](https://msdn.microsoft.com/en-us/library/mt607559.aspx)
 Adds an item to a campaign activity. 
-##[AddListMembersList](https://msdn.microsoft.com/en-us/library/mt607641.aspx)
+## [AddListMembersList](https://msdn.microsoft.com/en-us/library/mt607641.aspx)
 Adds members to a list. 
-##[AddMemberList](https://msdn.microsoft.com/en-us/library/mt607495.aspx)
+## [AddMemberList](https://msdn.microsoft.com/en-us/library/mt607495.aspx)
 Adds a member to a list (marketing list). 
-##[AddMembersTeam](https://msdn.microsoft.com/en-us/library/mt607496.aspx)
+## [AddMembersTeam](https://msdn.microsoft.com/en-us/library/mt607496.aspx)
 Adds members to a team. 
-##[AddPrincipalToQueue](https://msdn.microsoft.com/en-us/library/mt593089.aspx)
+## [AddPrincipalToQueue](https://msdn.microsoft.com/en-us/library/mt593089.aspx)
 Adds the specified principal to the list of queue members. 
-##[AddPrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607862.aspx)
+## [AddPrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607862.aspx)
 Adds a set of existing privileges to an existing role. 
-##[AddRecurrence](https://msdn.microsoft.com/en-us/library/mt607566.aspx)
+## [AddRecurrence](https://msdn.microsoft.com/en-us/library/mt607566.aspx)
 Adds recurrence information to an existing appointment. 
-##[AddSolutionComponent](https://msdn.microsoft.com/en-us/library/mt593057.aspx)
+## [AddSolutionComponent](https://msdn.microsoft.com/en-us/library/mt593057.aspx)
 Adds a solution component to an unmanaged solution. 
-##[AddToQueue](https://msdn.microsoft.com/en-us/library/mt607880.aspx)
+## [AddToQueue](https://msdn.microsoft.com/en-us/library/mt607880.aspx)
 Moves an entity record from a source queue to a destination queue.
 
-### Example
+## # Example
 ```JavaScript
 var request = WebApiClient.Requests.AddToQueueRequest
     .with({
@@ -265,178 +265,178 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
-##[AddUserToRecordTeam](https://msdn.microsoft.com/en-us/library/mt607951.aspx)
+## [AddUserToRecordTeam](https://msdn.microsoft.com/en-us/library/mt607951.aspx)
 Adds a user to the auto created access team for the specified record. 
-##[ApplyRecordCreationAndUpdateRule](https://msdn.microsoft.com/en-us/library/mt608069.aspx)
+## [ApplyRecordCreationAndUpdateRule](https://msdn.microsoft.com/en-us/library/mt608069.aspx)
 Applies record creation and update rules to activities in 365 created as a result of the integration with external applications. 
-##[ApplyRoutingRule](https://msdn.microsoft.com/en-us/library/mt608125.aspx)
+## [ApplyRoutingRule](https://msdn.microsoft.com/en-us/library/mt608125.aspx)
 Applies the active routing rule to an incident. 
-##[AutoMapEntity](https://msdn.microsoft.com/en-us/library/mt607766.aspx)
+## [AutoMapEntity](https://msdn.microsoft.com/en-us/library/mt607766.aspx)
 Generates a new set of attribute mappings based on the metadata. 
-##[Book](https://msdn.microsoft.com/en-us/library/mt718079.aspx)
+## [Book](https://msdn.microsoft.com/en-us/library/mt718079.aspx)
 Schedules or "books" an appointment, recurring appointment, or service appointment (service activity). 
-##[BulkDelete](https://msdn.microsoft.com/en-us/library/mt491158.aspx)
+## [BulkDelete](https://msdn.microsoft.com/en-us/library/mt491158.aspx)
 Submits a bulk delete job that deletes selected records in bulk. This job runs asynchronously in the background without blocking other activities.
-##[BulkDetectDuplicates](https://msdn.microsoft.com/en-us/library/mt491162.aspx)
+## [BulkDetectDuplicates](https://msdn.microsoft.com/en-us/library/mt491162.aspx)
 Submits an asynchronous system job that detects and logs multiple duplicate records.
-##[CalculateActualValueOpportunity](https://msdn.microsoft.com/en-us/library/mt607988.aspx)
+## [CalculateActualValueOpportunity](https://msdn.microsoft.com/en-us/library/mt607988.aspx)
 Calculates the value of an opportunity that is in the "Won" state. 
-##[CalculatePrice](https://msdn.microsoft.com/en-us/library/mt608012.aspx)
+## [CalculatePrice](https://msdn.microsoft.com/en-us/library/mt608012.aspx)
 Calculates price in an opportunity, quote, order, and invoice.
-##[CanBeReferenced](https://msdn.microsoft.com/en-us/library/mt593059.aspx)
+## [CanBeReferenced](https://msdn.microsoft.com/en-us/library/mt593059.aspx)
 Checks whether the specified entity can be the primary entity (one) in a one-to-many relationship. 
-##[CanBeReferencing](https://msdn.microsoft.com/en-us/library/mt607578.aspx)
+## [CanBeReferencing](https://msdn.microsoft.com/en-us/library/mt607578.aspx)
 Checkes whether an entity can be the referencing entity in a one-to-many relationship. 
-##[CancelContract](https://msdn.microsoft.com/en-us/library/mt607610.aspx)
+## [CancelContract](https://msdn.microsoft.com/en-us/library/mt607610.aspx)
 Cancels a contract. 
-##[CancelSalesOrder](https://msdn.microsoft.com/en-us/library/mt607587.aspx)
+## [CancelSalesOrder](https://msdn.microsoft.com/en-us/library/mt607587.aspx)
 Cancels a sales order. 
-##[CanManyToMany](https://msdn.microsoft.com/en-us/library/mt607577.aspx)
+## [CanManyToMany](https://msdn.microsoft.com/en-us/library/mt607577.aspx)
 Checks whether an entity can participate in a many-to-many relationship. 
-##[CloneAsPatch](https://msdn.microsoft.com/en-us/library/mt607802.aspx)
+## [CloneAsPatch](https://msdn.microsoft.com/en-us/library/mt607802.aspx)
 Creates a solution patch from a managed or unmanaged solution.
-##[CloneAsSolution](https://msdn.microsoft.com/en-us/library/mt607806.aspx)
+## [CloneAsSolution](https://msdn.microsoft.com/en-us/library/mt607806.aspx)
 Creates a new copy of an unmanged solution that contains the original solution plus all of its patches.
-##[CloneContract](https://msdn.microsoft.com/en-us/library/mt607895.aspx)
+## [CloneContract](https://msdn.microsoft.com/en-us/library/mt607895.aspx)
 Copies an existing contract and its line items. 
-##[CloneMobileOfflineProfile](https://msdn.microsoft.com/en-us/library/mt718080.aspx)
+## [CloneMobileOfflineProfile](https://msdn.microsoft.com/en-us/library/mt718080.aspx)
 For internal use only. 
-##[CloneProduct](https://msdn.microsoft.com/en-us/library/mt608030.aspx)
+## [CloneProduct](https://msdn.microsoft.com/en-us/library/mt608030.aspx)
 Copies an existing product family, product, or bundle under the same parent record. 
-##[CloseIncident](https://msdn.microsoft.com/en-us/library/mt607498.aspx)
+## [CloseIncident](https://msdn.microsoft.com/en-us/library/mt607498.aspx)
 Closes an incident (case).
-##[CloseQuote](https://msdn.microsoft.com/en-us/library/mt607685.aspx)
+## [CloseQuote](https://msdn.microsoft.com/en-us/library/mt607685.aspx)
 Closes a quote. 
-##[CompoundUpdateDuplicateDetectionRule](https://msdn.microsoft.com/en-us/library/mt608088.aspx)
+## [CompoundUpdateDuplicateDetectionRule](https://msdn.microsoft.com/en-us/library/mt608088.aspx)
 Updates a duplicate rule (duplicate detection rule) and its related duplicate rule conditions. 
-##[ConvertOwnerTeamToAccessTeam](https://msdn.microsoft.com/en-us/library/mt607749.aspx)
+## [ConvertOwnerTeamToAccessTeam](https://msdn.microsoft.com/en-us/library/mt607749.aspx)
 Converts a team of type owner to a team of type access. 
-##[ConvertProductToKit](https://msdn.microsoft.com/en-us/library/mt607933.aspx)
+## [ConvertProductToKit](https://msdn.microsoft.com/en-us/library/mt607933.aspx)
 Converts a product to a kit. 
-##[ConvertQuoteToSalesOrder](https://msdn.microsoft.com/en-us/library/mt607842.aspx)
+## [ConvertQuoteToSalesOrder](https://msdn.microsoft.com/en-us/library/mt607842.aspx)
 Converts a quote to a sales order. 
-##[ConvertSalesOrderToInvoice](https://msdn.microsoft.com/en-us/library/mt607736.aspx)
+## [ConvertSalesOrderToInvoice](https://msdn.microsoft.com/en-us/library/mt607736.aspx)
 Converts a sales order to an invoice. 
-##[CopyCampaign](https://msdn.microsoft.com/en-us/library/mt607820.aspx)
+## [CopyCampaign](https://msdn.microsoft.com/en-us/library/mt607820.aspx)
 Copies a campaign. 
-##[CopyCampaignResponse](https://msdn.microsoft.com/en-us/library/mt607655.aspx)
+## [CopyCampaignResponse](https://msdn.microsoft.com/en-us/library/mt607655.aspx)
 Creates a copy of a campaign response
-##[CopyDynamicListToStatic](https://msdn.microsoft.com/en-us/library/mt593064.aspx)
+## [CopyDynamicListToStatic](https://msdn.microsoft.com/en-us/library/mt593064.aspx)
 Creates a static list from the specified dynamic list and add the members that satisfy the dynamic list query criteria to the static list. 
-##[CopyMembersList](https://msdn.microsoft.com/en-us/library/mt607620.aspx )
+## [CopyMembersList](https://msdn.microsoft.com/en-us/library/mt607620.aspx )
 Copies the members from the source list to the target list without creating duplicates. 
-##[CopySystemForm](https://msdn.microsoft.com/en-us/library/mt608044.aspx)
+## [CopySystemForm](https://msdn.microsoft.com/en-us/library/mt608044.aspx)
 Creates a new entity form that is based on an existing entity form. 
-##[CreateActivitiesList](https://msdn.microsoft.com/en-us/library/mt607931.aspx)
+## [CreateActivitiesList](https://msdn.microsoft.com/en-us/library/mt607931.aspx)
 Creates a quick campaign to distribute an activity to members of a list (marketing list). 
-##[CreateCustomerRelationships](https://msdn.microsoft.com/en-us/library/mt491161.aspx)
+## [CreateCustomerRelationships](https://msdn.microsoft.com/en-us/library/mt491161.aspx)
 Creates a new customer lookup attribute, and optionally, to add it to a specified unmanaged solution.
-##[CreateException](https://msdn.microsoft.com/en-us/library/mt593100.aspx)
+## [CreateException](https://msdn.microsoft.com/en-us/library/mt593100.aspx)
 Creates an exception for the recurring appointment instance. 
-##[CreateInstance](https://msdn.microsoft.com/en-us/library/mt608070.aspx)
+## [CreateInstance](https://msdn.microsoft.com/en-us/library/mt608070.aspx)
 Creates future unexpanded instances for the recurring appointment master. 
-##[CreateKnowledgeArticleTranslation](https://msdn.microsoft.com/en-us/library/mt607622.aspx)
+## [CreateKnowledgeArticleTranslation](https://msdn.microsoft.com/en-us/library/mt607622.aspx)
 Creates translation of a knowledge article instance.
-##[CreateKnowledgeArticleVersion](https://msdn.microsoft.com/en-us/library/mt607825.aspx)
+## [CreateKnowledgeArticleVersion](https://msdn.microsoft.com/en-us/library/mt607825.aspx)
 Creates a major or minor version of a knowledge article instance.
-##[CreateWorkflowFromTemplate](https://msdn.microsoft.com/en-us/library/mt622404.aspx)
+## [CreateWorkflowFromTemplate](https://msdn.microsoft.com/en-us/library/mt622404.aspx)
 Creates a workflow (process) from a workflow template. 
-##[DeleteAndPromote](https://msdn.microsoft.com/en-us/library/mt607488.aspx)
+## [DeleteAndPromote](https://msdn.microsoft.com/en-us/library/mt607488.aspx)
 Replaces managed solution (A) plus all of its patches with managed solution (B) that is the clone of (A) and all of its patches.
-##[DeleteAuditData](https://msdn.microsoft.com/en-us/library/mt607758.aspx)
+## [DeleteAuditData](https://msdn.microsoft.com/en-us/library/mt607758.aspx)
 Deletes all audit data records up until a specified end date. 
-##[DeleteOpenInstances](https://msdn.microsoft.com/en-us/library/mt608051.aspx)
+## [DeleteOpenInstances](https://msdn.microsoft.com/en-us/library/mt608051.aspx)
 Deletes instances of a recurring appointment master that have an “Open” state. 
-##[DeleteOptionValue](https://msdn.microsoft.com/en-us/library/mt607754.aspx)
+## [DeleteOptionValue](https://msdn.microsoft.com/en-us/library/mt607754.aspx)
 Deletes an option value in a global or local option set. 
-##[DeliverIncomingEmail](https://msdn.microsoft.com/en-us/library/mt607515.aspx)
+## [DeliverIncomingEmail](https://msdn.microsoft.com/en-us/library/mt607515.aspx)
 Creates an email activity record from an incoming email message. 
-##[DeliverPromoteEmail](https://msdn.microsoft.com/en-us/library/mt608033.aspx)
+## [DeliverPromoteEmail](https://msdn.microsoft.com/en-us/library/mt608033.aspx)
 Creates an email activity record from the specified email message 
-##[DeprovisionLanguage](https://msdn.microsoft.com/en-us/library/mt608078.aspx)
+## [DeprovisionLanguage](https://msdn.microsoft.com/en-us/library/mt608078.aspx)
 Deprovisions a language. 
-##[DistributeCampaignActivity](https://msdn.microsoft.com/en-us/library/mt607926.aspx)
+## [DistributeCampaignActivity](https://msdn.microsoft.com/en-us/library/mt607926.aspx)
 Creates a bulk operation that distributes a campaign activity. 
-##[ExecuteWorkflow](https://msdn.microsoft.com/en-us/library/mt491159.aspx)
+## [ExecuteWorkflow](https://msdn.microsoft.com/en-us/library/mt491159.aspx)
 Executes a workflow.
-##[ExportMappingsImportMap](https://msdn.microsoft.com/en-us/library/mt622402.aspx)
+## [ExportMappingsImportMap](https://msdn.microsoft.com/en-us/library/mt622402.aspx)
 Exports a data map as an XML formatted data. 
-##[ExportSolution](https://msdn.microsoft.com/en-us/library/mt607590.aspx)
+## [ExportSolution](https://msdn.microsoft.com/en-us/library/mt607590.aspx)
 Exports a solution. 
-##[ExportTranslation](https://msdn.microsoft.com/en-us/library/mt608097.aspx)
+## [ExportTranslation](https://msdn.microsoft.com/en-us/library/mt608097.aspx)
 Exports all translations for a specific solution to a compressed file. 
-##[FulfillSalesOrder](https://msdn.microsoft.com/en-us/library/mt607784.aspx)
+## [FulfillSalesOrder](https://msdn.microsoft.com/en-us/library/mt607784.aspx)
 Fulfills a sales order.
-##[FullTextSearchKnowledgeArticle](https://msdn.microsoft.com/en-us/library/mt491160.aspx)
+## [FullTextSearchKnowledgeArticle](https://msdn.microsoft.com/en-us/library/mt491160.aspx)
 Performs a full-text search on knowledge articles in Dynamics 365 using the specified search text.
-##[GenerateInvoiceFromOpportunity](https://msdn.microsoft.com/en-us/library/mt593066.aspx)
+## [GenerateInvoiceFromOpportunity](https://msdn.microsoft.com/en-us/library/mt593066.aspx)
 Generates an invoice from an opportunity. 
-##[GenerateQuoteFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607591.aspx)
+## [GenerateQuoteFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607591.aspx)
 Generates a quote from an opportunity. 
-##[GenerateSalesOrderFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607659.aspx)
+## [GenerateSalesOrderFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607659.aspx)
 Generates a sales order (order) from an opportunity. 
-##[GenerateSocialProfile](https://msdn.microsoft.com/en-us/library/mt593014.aspx)
+## [GenerateSocialProfile](https://msdn.microsoft.com/en-us/library/mt593014.aspx)
 Returns an existing social profile record if one exists, otherwise generates a new one and returns it. 
-##[GetInvoiceProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607526.aspx)
+## [GetInvoiceProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607526.aspx)
 Retrieves the products from an opportunity and copy them to the invoice. 
-##[GetQuoteProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607548.aspx)
+## [GetQuoteProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607548.aspx)
 Retrieves the products from an opportunity and copy them to the quote. 
-##[GetSalesOrderProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607869.aspx)
+## [GetSalesOrderProductsFromOpportunity](https://msdn.microsoft.com/en-us/library/mt607869.aspx)
 Retrieves the products from an opportunity and copy them to the sales order. 
-##[GetTrackingTokenEmail](https://msdn.microsoft.com/en-us/library/mt593007.aspx)
+## [GetTrackingTokenEmail](https://msdn.microsoft.com/en-us/library/mt593007.aspx)
 Returns a tracking token that can then be passed as a parameter to the SendEmailRequest message. 
-##[ImportFieldTranslation](https://msdn.microsoft.com/en-us/library/mt608013.aspx)
+## [ImportFieldTranslation](https://msdn.microsoft.com/en-us/library/mt608013.aspx)
 Imports translations from a compressed file.
-##[ImportMappingsImportMap](https://msdn.microsoft.com/en-us/library/mt607768.aspx)
+## [ImportMappingsImportMap](https://msdn.microsoft.com/en-us/library/mt607768.aspx)
 Imports the XML representation of a data map and create an import map (data map) based on this data. 
-##[ImportRecordsImport](https://msdn.microsoft.com/en-us/library/mt622418.aspx)
+## [ImportRecordsImport](https://msdn.microsoft.com/en-us/library/mt622418.aspx)
 Submits an asynchronous job that uploads the transformed data into Microsoft Dynamics 365.
-##[ImportSolution](https://msdn.microsoft.com/en-us/library/mt608117.aspx)
+## [ImportSolution](https://msdn.microsoft.com/en-us/library/mt608117.aspx)
 Imports a solution. 
-##[ImportTranslation](https://msdn.microsoft.com/en-us/library/mt607744.aspx)
+## [ImportTranslation](https://msdn.microsoft.com/en-us/library/mt607744.aspx)
 Imports translations from a compressed file. 
-##[InsertOptionValue](https://msdn.microsoft.com/en-us/library/mt607647.aspx)
+## [InsertOptionValue](https://msdn.microsoft.com/en-us/library/mt607647.aspx)
 Inserts a new option value for a global or local option set. 
-##[InsertStatusValue](https://msdn.microsoft.com/en-us/library/mt607839.aspx)
+## [InsertStatusValue](https://msdn.microsoft.com/en-us/library/mt607839.aspx)
 Inserts a new option into a StatusAttributeMetadata attribute. 
-##[InstallSampleData](https://msdn.microsoft.com/en-us/library/mt608101.aspx)
+## [InstallSampleData](https://msdn.microsoft.com/en-us/library/mt608101.aspx)
 Installs the sample data. 
-##[InstantiateFilters](https://msdn.microsoft.com/en-us/library/mt607877.aspx)
+## [InstantiateFilters](https://msdn.microsoft.com/en-us/library/mt607877.aspx)
 Instantiates a set of filters for Dynamics 365 for Outlook for the specified user. 
-##[InstantiateTemplate](https://msdn.microsoft.com/en-us/library/mt592993.aspx)
+## [InstantiateTemplate](https://msdn.microsoft.com/en-us/library/mt592993.aspx)
 Creates an email message from a template (email template). 
-##[LockInvoicePricing](https://msdn.microsoft.com/en-us/library/mt607781.aspx)
+## [LockInvoicePricing](https://msdn.microsoft.com/en-us/library/mt607781.aspx)
 Locks the total price of products and services that are specified in the invoice. 
-##[LockSalesOrderPricing](https://msdn.microsoft.com/en-us/library/mt607804.aspx)
+## [LockSalesOrderPricing](https://msdn.microsoft.com/en-us/library/mt607804.aspx)
 Locks the total price of products and services that are specified in the sales order (order). 
-##[LoseOpportunity](https://msdn.microsoft.com/en-us/library/mt607618.aspx)
+## [LoseOpportunity](https://msdn.microsoft.com/en-us/library/mt607618.aspx)
 Sets the state of an opportunity to Lost. 
-##[Merge](https://msdn.microsoft.com/en-us/library/mt607669.aspx)
+## [Merge](https://msdn.microsoft.com/en-us/library/mt607669.aspx)
 Merges the information from two entity records of the same type. 
-##[OrderOption](https://msdn.microsoft.com/en-us/library/mt607483.aspx)
+## [OrderOption](https://msdn.microsoft.com/en-us/library/mt607483.aspx)
 Sets the order for an option set. 
-##[ParseImport](https://msdn.microsoft.com/en-us/library/mt622440.aspx)
+## [ParseImport](https://msdn.microsoft.com/en-us/library/mt622440.aspx)
 Submits an asynchronous job that parses all import files that are associated with the specified import (data import). 
-##[PickFromQueue](https://msdn.microsoft.com/en-us/library/mt593071.aspx)
+## [PickFromQueue](https://msdn.microsoft.com/en-us/library/mt593071.aspx)
 Assigns a queue item to a user and optionally remove the queue item from the queue. 
-##[ProcessInboundEmail](https://msdn.microsoft.com/en-us/library/mt607787.aspx)
+## [ProcessInboundEmail](https://msdn.microsoft.com/en-us/library/mt607787.aspx)
 Processes the email responses from a marketing campaign. 
-##[PropagateByExpression](https://msdn.microsoft.com/en-us/library/mt491163.aspx)
+## [PropagateByExpression](https://msdn.microsoft.com/en-us/library/mt491163.aspx)
 Creates a quick campaign to distribute an activity to accounts, contacts, or leads that are selected by a query. 
-##[ProvisionLanguage](https://msdn.microsoft.com/en-us/library/mt608077.aspx)
+## [ProvisionLanguage](https://msdn.microsoft.com/en-us/library/mt608077.aspx)
 Provisions a new language. 
-##[PublishAllXml](https://msdn.microsoft.com/en-us/library/mt607699.aspx)
+## [PublishAllXml](https://msdn.microsoft.com/en-us/library/mt607699.aspx)
 Publishes all changes to solution components. 
-##[PublishDuplicateRule](https://msdn.microsoft.com/en-us/library/mt622423.aspx)
+## [PublishDuplicateRule](https://msdn.microsoft.com/en-us/library/mt622423.aspx)
 Submits an asynchronous job to publish a duplicate rule. 
-##[PublishProductHierarchy](https://msdn.microsoft.com/en-us/library/mt593011.aspx)
+## [PublishProductHierarchy](https://msdn.microsoft.com/en-us/library/mt593011.aspx)
 Publishes a product family record and all its child records. 
-##[PublishTheme](https://msdn.microsoft.com/en-us/library/mt608018.aspx)
+## [PublishTheme](https://msdn.microsoft.com/en-us/library/mt608018.aspx)
 Publishes a theme and set it as the current theme. 
-##[PublishXml](https://msdn.microsoft.com/en-us/library/mt593076.aspx)
+## [PublishXml](https://msdn.microsoft.com/en-us/library/mt593076.aspx)
 Publishes specified solution components. 
 
-### Example
+## # Example
 ```JavaScript
 var xml = "<importexportxml><entities><entity>account</entity></entities></importexportxml>";
 
@@ -455,56 +455,56 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
-##[QualifyLead](https://msdn.microsoft.com/en-us/library/mt491164.aspx)
+## [QualifyLead](https://msdn.microsoft.com/en-us/library/mt491164.aspx)
 Qualifies a lead and create account, contact, and opportunity records that are linked to the originating lead record. 
-##[QualifyMemberList](https://msdn.microsoft.com/en-us/library/mt607614.aspx)
+## [QualifyMemberList](https://msdn.microsoft.com/en-us/library/mt607614.aspx)
 Qualifies the specified list and either override the list members or remove them according to the specified option. 
-##[QueryExpressionToFetchXml](https://msdn.microsoft.com/en-us/library/mt491165.aspx)
+## [QueryExpressionToFetchXml](https://msdn.microsoft.com/en-us/library/mt491165.aspx)
 Converts a QueryExpression query to its equivalent FetchXML query
-##[ReassignObjectsOwner](https://msdn.microsoft.com/en-us/library/mt607627.aspx)
+## [ReassignObjectsOwner](https://msdn.microsoft.com/en-us/library/mt607627.aspx)
 Reassigns all records that are owned by the security principal (user or team) to another security principal (user or team). 
-##[ReassignObjectsSystemUser](https://msdn.microsoft.com/en-us/library/mt607965.aspx)
+## [ReassignObjectsSystemUser](https://msdn.microsoft.com/en-us/library/mt607965.aspx)
 Reassigns all records that are owned by a specified user to another security principal (user or team). 
-##[Recalculate](https://msdn.microsoft.com/en-us/library/mt607675.aspx)
+## [Recalculate](https://msdn.microsoft.com/en-us/library/mt607675.aspx)
 Recalculate system-computed values for rollup fields in the goal hierarchy. 
-##[ReleaseToQueue](https://msdn.microsoft.com/en-us/library/mt593031.aspx)
+## [ReleaseToQueue](https://msdn.microsoft.com/en-us/library/mt593031.aspx)
 Assigns a queue item back to the queue owner so others can pick it. 
-##[RemoveFromQueue](https://msdn.microsoft.com/en-us/library/mt607534.aspx)
+## [RemoveFromQueue](https://msdn.microsoft.com/en-us/library/mt607534.aspx)
 Removes a queue item from a queue. 
-##[RemoveMembersTeam](https://msdn.microsoft.com/en-us/library/mt607537.aspx)
+## [RemoveMembersTeam](https://msdn.microsoft.com/en-us/library/mt607537.aspx)
 Removes members from a team.
-##[RemoveParent](https://msdn.microsoft.com/en-us/library/mt607528.aspx)
+## [RemoveParent](https://msdn.microsoft.com/en-us/library/mt607528.aspx)
 Removes the parent for a system user (user) record. 
-##[RemovePrivilegeRole](https://msdn.microsoft.com/en-us/library/mt593107.aspx)
+## [RemovePrivilegeRole](https://msdn.microsoft.com/en-us/library/mt593107.aspx)
 Removes a privilege from an existing role. 
-##[RemoveSolutionComponent](https://msdn.microsoft.com/en-us/library/mt608116.aspx)
+## [RemoveSolutionComponent](https://msdn.microsoft.com/en-us/library/mt608116.aspx)
 Removes a component from an unmanaged solution. 
-##[RemoveUserFromRecordTeam](https://msdn.microsoft.com/en-us/library/mt607735.aspx)
+## [RemoveUserFromRecordTeam](https://msdn.microsoft.com/en-us/library/mt607735.aspx)
 Removes a user from the auto created access team for the specified record. 
-##[RenewContract](https://msdn.microsoft.com/en-us/library/mt593084.aspx)
+## [RenewContract](https://msdn.microsoft.com/en-us/library/mt593084.aspx)
 Renews a contract and create the contract details for a new contract. 
-##[RenewEntitlement](https://msdn.microsoft.com/en-us/library/mt607893.aspx)
+## [RenewEntitlement](https://msdn.microsoft.com/en-us/library/mt607893.aspx)
 Renews an entitlement. 
-##[ReplacePrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607752.aspx)
+## [ReplacePrivilegesRole](https://msdn.microsoft.com/en-us/library/mt607752.aspx)
 Replaces the privilege set of an existing role. 
-##[Reschedule](https://msdn.microsoft.com/en-us/library/mt718082.aspx)
+## [Reschedule](https://msdn.microsoft.com/en-us/library/mt718082.aspx)
 Reschedules an appointment, recurring appointment, or service appointment (service activity). 
-##[ResetUserFilters](https://msdn.microsoft.com/en-us/library/mt607633.aspx)
+## [ResetUserFilters](https://msdn.microsoft.com/en-us/library/mt607633.aspx)
 Resets the offline data filters for the calling user to the default filters for the organization. 
-##[RevertProduct](https://msdn.microsoft.com/en-us/library/mt608006.aspx)
+## [RevertProduct](https://msdn.microsoft.com/en-us/library/mt608006.aspx)
 Reverts changes done to properties of a product family, product, or bundle record, and set it back to its last published (active) state. 
-##[ReviseQuote](https://msdn.microsoft.com/en-us/library/mt607543.aspx)
+## [ReviseQuote](https://msdn.microsoft.com/en-us/library/mt607543.aspx)
 Sets the state of a quote to Draft. 
-##[RevokeAccess](https://msdn.microsoft.com/en-us/library/mt607505.aspx)
+## [RevokeAccess](https://msdn.microsoft.com/en-us/library/mt607505.aspx)
 Replaces the access rights on the target record for the specified security principal (user or team). 
-##[RouteTo](https://msdn.microsoft.com/en-us/library/mt607729.aspx)
+## [RouteTo](https://msdn.microsoft.com/en-us/library/mt607729.aspx)
 Routes a queue item to a queue, a user, or a team. 
-##[SendBulkMail](https://msdn.microsoft.com/en-us/library/mt491166.aspx)
+## [SendBulkMail](https://msdn.microsoft.com/en-us/library/mt491166.aspx)
 Sends bulk email messages.
-##[SendEmail](https://msdn.microsoft.com/en-us/library/mt608061.aspx)
+## [SendEmail](https://msdn.microsoft.com/en-us/library/mt608061.aspx)
 Sends an e-mail message. 
 
-###Example
+## #Example
 ```JavaScript
 // Execute from console when on a draft email form
 var request = WebApiClient.Requests.SendEmailRequest
@@ -523,24 +523,24 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
-##[SendEmailFromTemplate](https://msdn.microsoft.com/en-us/library/mt607523.aspx)
+## [SendEmailFromTemplate](https://msdn.microsoft.com/en-us/library/mt607523.aspx)
 Sends an e-mail message to a recipient using an e-mail template. 
-##[SendFax](https://msdn.microsoft.com/en-us/library/mt607670.aspx)
+## [SendFax](https://msdn.microsoft.com/en-us/library/mt607670.aspx)
 Sends a fax. 
-##[SendTemplate](https://msdn.microsoft.com/en-us/library/mt607717.aspx)
+## [SendTemplate](https://msdn.microsoft.com/en-us/library/mt607717.aspx)
 Sends a bulk email message that is created from a template. 
-##[SetBusinessEquipment](https://msdn.microsoft.com/en-us/library/mt608087.aspx)
+## [SetBusinessEquipment](https://msdn.microsoft.com/en-us/library/mt608087.aspx)
 Assigns equipment (facility/equipment) to a specific business unit. 
-##[SetBusinessSystemUser](https://msdn.microsoft.com/en-us/library/mt593023.aspx)
+## [SetBusinessSystemUser](https://msdn.microsoft.com/en-us/library/mt593023.aspx)
 Moves a system user (user) to a different business unit. 
-##[SetDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608039.aspx)
+## [SetDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608039.aspx)
 Sets or restore the data encryption key. 
-##[SetFeatureStatus](https://msdn.microsoft.com/en-us/library/mt491167.aspx)
+## [SetFeatureStatus](https://msdn.microsoft.com/en-us/library/mt491167.aspx)
 TODO: SetFeatureStatus Action Description (Obviously no description yet)
-##[SetLocLabels](https://msdn.microsoft.com/en-us/library/mt607609.aspx)
+## [SetLocLabels](https://msdn.microsoft.com/en-us/library/mt607609.aspx)
 Sets localized labels for a limited set of entity attributes. 
 
-### Example
+## # Example
 ```JavaScript
 var viewId = "31089fd8-596a-47be-9c9c-3ff82c7a8f8c";
 var request = WebApiClient.Requests.SetLocLabelsRequest
@@ -563,39 +563,39 @@ WebApiClient.Execute(request)
         // Handle error
     });
 ```
-##[SetParentSystemUser](https://msdn.microsoft.com/en-us/library/mt607617.aspx)
+## [SetParentSystemUser](https://msdn.microsoft.com/en-us/library/mt607617.aspx)
 Sets a new parent system user (user) for the specified user. 
-##[SetProcess](https://msdn.microsoft.com/en-us/library/mt607705.aspx)
+## [SetProcess](https://msdn.microsoft.com/en-us/library/mt607705.aspx)
 Sets the process that associates with a given target entity. The user can set to another business process or specify null to clear out the current process.
-##[SetReportRelated](https://msdn.microsoft.com/en-us/library/mt607765.aspx)
+## [SetReportRelated](https://msdn.microsoft.com/en-us/library/mt607765.aspx)
 Links an instance of a report entity to related entities. 
-##[TransformImport](https://msdn.microsoft.com/en-us/library/mt608027.aspx)
+## [TransformImport](https://msdn.microsoft.com/en-us/library/mt608027.aspx)
 Submits an asynchronous job that transforms the parsed data. 
-##[TriggerServiceEndpointCheck](https://msdn.microsoft.com/en-us/library/mt622443.aspx)
+## [TriggerServiceEndpointCheck](https://msdn.microsoft.com/en-us/library/mt622443.aspx)
 Validates the configuration of a Microsoft Azure Service Bus solution’s service endpoint. 
-##[UninstallSampleData](https://msdn.microsoft.com/en-us/library/mt608045.aspx)
+## [UninstallSampleData](https://msdn.microsoft.com/en-us/library/mt608045.aspx)
 Uninstalls the sample data.
-##[UnlockInvoicePricing](https://msdn.microsoft.com/en-us/library/mt608015.aspx)
+## [UnlockInvoicePricing](https://msdn.microsoft.com/en-us/library/mt608015.aspx)
 Unlocks pricing for an invoice. 
-##[UnlockSalesOrderPricing](https://msdn.microsoft.com/en-us/library/mt608026.aspx)
+## [UnlockSalesOrderPricing](https://msdn.microsoft.com/en-us/library/mt608026.aspx)
 Unlocks pricing for a sales order (order). 
-##[UnpublishDuplicateRule](https://msdn.microsoft.com/en-us/library/mt593018.aspx)
+## [UnpublishDuplicateRule](https://msdn.microsoft.com/en-us/library/mt593018.aspx)
 Submits an asynchronous job to unpublish a duplicate rule. 
-##[UpdateFeatureConfig](https://msdn.microsoft.com/en-us/library/mt491168.aspx)
+## [UpdateFeatureConfig](https://msdn.microsoft.com/en-us/library/mt491168.aspx)
 TODO: UpdateFeatureConfig Action Description (Missing)
-##[UpdateOptionValue](https://msdn.microsoft.com/en-us/library/mt607949.aspx)
+## [UpdateOptionValue](https://msdn.microsoft.com/en-us/library/mt607949.aspx)
 Updates an option value in a global or local option set. 
-##[UpdateProductProperties](https://msdn.microsoft.com/en-us/library/mt607561.aspx)
+## [UpdateProductProperties](https://msdn.microsoft.com/en-us/library/mt607561.aspx)
 Updates values of the property instances (dynamic property instances) for a product added to an opportunity, quote, order, or invoice. 
-##[UpdateSolutionComponent](https://msdn.microsoft.com/en-us/library/mt607611.aspx)
+## [UpdateSolutionComponent](https://msdn.microsoft.com/en-us/library/mt607611.aspx)
 Updates a component in an unmanaged solution.
-##[UpdateStateValue](https://msdn.microsoft.com/en-us/library/mt607556.aspx)
+## [UpdateStateValue](https://msdn.microsoft.com/en-us/library/mt607556.aspx)
 Updates an option set value in for a StateAttributeMetadata attribute. 
-##[Validate](https://msdn.microsoft.com/en-us/library/mt607767.aspx)
+## [Validate](https://msdn.microsoft.com/en-us/library/mt607767.aspx)
 Verifies that an appointment or service appointment (service activity) has valid available resources for the activity, duration, and site, as appropriate. 
-##[ValidateSavedQuery](https://msdn.microsoft.com/en-us/library/mt607945.aspx)
+## [ValidateSavedQuery](https://msdn.microsoft.com/en-us/library/mt607945.aspx)
 Validates a saved query.
-##[WinOpportunity](https://msdn.microsoft.com/en-us/library/mt607971.aspx)
+## [WinOpportunity](https://msdn.microsoft.com/en-us/library/mt607971.aspx)
 Sets the state of an opportunity to Won. 
-##[WinQuote](https://msdn.microsoft.com/en-us/library/mt607710.aspx)
+## [WinQuote](https://msdn.microsoft.com/en-us/library/mt607710.aspx)
 Sets the state of a quote to Won. 
