@@ -121,7 +121,7 @@ Retrieves the number of used and available licenses for a deployment of Microsof
 ## [RetrieveLocLabels](https://msdn.microsoft.com/en-us/library/mt683538.aspx)
 Retrieves localized labels for a limited set of entity attributes.
 
-## #Example
+### Example
 ```JavaScript
 var viewId = "31089fd8-596a-47be-9c9c-3ff82c7a8f8c";
 var request = WebApiClient.Requests.RetrieveLocLabelsRequest
@@ -208,7 +208,7 @@ Validates a rule for a recurring appointment.
 ## [WhoAmI](https://msdn.microsoft.com/en-us/library/mt607925.aspx)
 Retrieves the system user ID for the currently logged on user or the user under whose context the code is running. 
 
-## #Example
+### Example
 ```JavaScript
 var request = WebApiClient.Requests.WhoAmIRequest;
 
@@ -244,7 +244,7 @@ Adds a solution component to an unmanaged solution.
 ## [AddToQueue](https://msdn.microsoft.com/en-us/library/mt607880.aspx)
 Moves an entity record from a source queue to a destination queue.
 
-## # Example
+###  Example
 ```JavaScript
 var request = WebApiClient.Requests.AddToQueueRequest
     .with({
@@ -436,7 +436,7 @@ Publishes a theme and set it as the current theme.
 ## [PublishXml](https://msdn.microsoft.com/en-us/library/mt593076.aspx)
 Publishes specified solution components. 
 
-## # Example
+###  Example
 ```JavaScript
 var xml = "<importexportxml><entities><entity>account</entity></entities></importexportxml>";
 
@@ -504,7 +504,7 @@ Sends bulk email messages.
 ## [SendEmail](https://msdn.microsoft.com/en-us/library/mt608061.aspx)
 Sends an e-mail message. 
 
-## #Example
+### Example
 ```JavaScript
 // Execute from console when on a draft email form
 var request = WebApiClient.Requests.SendEmailRequest
@@ -540,7 +540,7 @@ TODO: SetFeatureStatus Action Description (Obviously no description yet)
 ## [SetLocLabels](https://msdn.microsoft.com/en-us/library/mt607609.aspx)
 Sets localized labels for a limited set of entity attributes. 
 
-## # Example
+###  Example
 ```JavaScript
 var viewId = "31089fd8-596a-47be-9c9c-3ff82c7a8f8c";
 var request = WebApiClient.Requests.SetLocLabelsRequest
