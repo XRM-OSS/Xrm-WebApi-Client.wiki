@@ -163,7 +163,7 @@ Retrieves the access rights of the specified security principal (team or user) t
 ### Example
 Below code can be used when being on the form of an account record and pasting first WebApiClient and then this example into the browser console:
 
-```
+```JavaScript
 var request = WebApiClient.Requests.RetrievePrincipalAccessRequest.with({
     entityName: "systemuser", 
     entityId: frames[0].Xrm.Page.context.getUserId().replace("{","").replace("}",""), 
