@@ -175,7 +175,7 @@ var request = WebApiClient.Requests.RetrievePrincipalAccessRequest.with({
 
 WebApiClient.Execute(request)
 .then(function(result){
-    debugger;
+    console.log(result);
 });
 ```
 
