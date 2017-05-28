@@ -159,6 +159,26 @@ Retrieves the data from the parse table.
 Retrieves pages of posts, including comments for each post, for all records that the calling user is following. 
 ## [RetrievePrincipalAccess](https://msdn.microsoft.com/en-us/library/mt683539.aspx)
 Retrieves the access rights of the specified security principal (team or user) to the specified record.
+
+### Example
+Below code can be used when being on the form of an account record and pasting first WebApiClient and then this example into the browser console:
+
+```
+var request = WebApiClient.Requests.RetrievePrincipalAccessRequest.with({
+    entityName: "systemuser", 
+    entityId: frames[0].Xrm.Page.context.getUserId().replace("{","").replace("}",""), 
+    urlParams: { 
+        Target:'{"@odata.id":"accounts(' + frames[0].Xrm.Page.data.entity.getId().replace("{","").replace("}","") + ')"}' 
+    }
+});
+
+
+WebApiClient.Execute(request)
+.then(function(result){
+    debugger;
+});
+```
+
 ## [RetrievePrincipalAttributePrivileges](https://msdn.microsoft.com/en-us/library/mt607755.aspx)
 Retrieves all the secured attribute privileges a user or team has through direct or indirect (through team membership) associations with the FieldSecurityProfile entity. 
 ## [RetrievePrincipalSyncAttributeMappings](https://msdn.microsoft.com/en-us/library/mt593098.aspx)
