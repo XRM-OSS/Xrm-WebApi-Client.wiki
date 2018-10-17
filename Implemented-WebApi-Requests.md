@@ -268,7 +268,7 @@ var request = WebApiClient.Requests.AddSolutionComponentRequest.with({
 	payload: {
 		ComponentId: "[ComponentId]",
 		ComponentType: 61, // Gather this from CRM SDK in SampleCode/CS/HelperCode/OptionSets.cs, named ComponentType
-		SolutionUniqueName: "Export",
+		SolutionUniqueName: "[SolutionUniqueName]",
 		AddRequiredComponents: false
 	}
 });
