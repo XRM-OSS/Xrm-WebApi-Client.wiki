@@ -261,6 +261,23 @@ Adds a set of existing privileges to an existing role.
 Adds recurrence information to an existing appointment. 
 ## [AddSolutionComponent](https://msdn.microsoft.com/en-us/library/mt593057.aspx)
 Adds a solution component to an unmanaged solution. 
+
+### Example
+```JavaScript
+var request = WebApiClient.Requests.AddSolutionComponentRequest.with({
+	payload: {
+		ComponentId: "[ComponentId]",
+		ComponentType: 61, // Gather this from CRM SDK in SampleCode/CS/HelperCode/OptionSets.cs, named ComponentType
+		SolutionUniqueName: "Export",
+		AddRequiredComponents: false
+	}
+});
+
+WebApiClient.Execute(request)
+.then(console.dir)
+.catch(console.dir);
+```
+
 ## [AddToQueue](https://msdn.microsoft.com/en-us/library/mt607880.aspx)
 Moves an entity record from a source queue to a destination queue.
 
