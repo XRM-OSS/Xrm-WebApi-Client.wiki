@@ -342,6 +342,25 @@ For internal use only.
 Copies an existing product family, product, or bundle under the same parent record. 
 ## [CloseIncident](https://msdn.microsoft.com/en-us/library/mt607498.aspx)
 Closes an incident (case).
+
+Example:
+```javascript
+const closeRequest = context.WebApiClient.Requests.CloseIncidentRequest.with({
+                payload: {
+                    IncidentResolution: {
+                        "incidentid@odata.bind": `/incidents(your-incident-id)`,
+                        subject: "Title for the incident resolution",
+                        timespent: 60, //minutes it took for solving
+                        description: "We solved it by..."
+                    },
+                    Status: 5 // Set to solved
+                }
+            });
+
+            return context.WebApiClient.Execute(closeRequest)
+            .then(...)
+            .catch(...);
+```
 ## [CloseQuote](https://msdn.microsoft.com/en-us/library/mt607685.aspx)
 Closes a quote. 
 ## [CompoundUpdateDuplicateDetectionRule](https://msdn.microsoft.com/en-us/library/mt608088.aspx)
