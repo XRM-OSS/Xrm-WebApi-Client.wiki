@@ -75,6 +75,8 @@ WebApiClient.Execute(WebApiClient.Requests.RetrieveApplicationRibbonRequest)
 .then(r => console.dir(r.CompressedApplicationRibbonXml))
 ```
 
+CompressedApplicationRibbonXml is the base64 string representation of a zip file which contains the application ribbon xml 👍 
+
 ## [RetrieveAuditPartitionList](https://msdn.microsoft.com/en-us/library/mt593106.aspx)
 Retrieves the list of database partitions that are used to store audited history data. 
 ## [RetrieveAvailableLanguages](https://msdn.microsoft.com/en-us/library/mt607635.aspx)
