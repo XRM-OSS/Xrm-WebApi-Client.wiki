@@ -68,6 +68,13 @@ Retrieves the collection of users that report to the specified system user (user
 Retrieves metadata information about all the entities. 
 ## [RetrieveApplicationRibbon](https://msdn.microsoft.com/en-us/library/mt607503.aspx)
 Retrieve the data that defines the content and behavior of the application ribbon. 
+
+### Example
+```JS
+WebApiClient.Execute(WebApiClient.Requests.RetrieveApplicationRibbonRequest)
+.then(r => console.dir(r.CompressedApplicationRibbonXml))
+```
+
 ## [RetrieveAuditPartitionList](https://msdn.microsoft.com/en-us/library/mt593106.aspx)
 Retrieves the list of database partitions that are used to store audited history data. 
 ## [RetrieveAvailableLanguages](https://msdn.microsoft.com/en-us/library/mt607635.aspx)
