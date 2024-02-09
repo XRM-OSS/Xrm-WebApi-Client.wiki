@@ -117,6 +117,7 @@ WebApiClient.Execute(request)
     .catch(function(error) {
         // Handle error
     });
+```
 ## [RetrieveDependenciesForUninstall](https://msdn.microsoft.com/en-us/library/mt607791.aspx)
 Retrieves a list of the solution component dependencies that can prevent you from uninstalling a managed solution. 
 ## [RetrieveDependentComponents](https://msdn.microsoft.com/en-us/library/mt593045.aspx)
