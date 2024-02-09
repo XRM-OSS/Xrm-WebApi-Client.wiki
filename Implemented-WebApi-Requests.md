@@ -98,7 +98,25 @@ Retrieve information about the current organization.
 ## [RetrieveDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608110.aspx)
 Retrieves the data encryption key value. 
 ## [RetrieveDependenciesForDelete](https://msdn.microsoft.com/en-us/library/mt607985.aspx)
-Retrieves a collection of dependency records that describe any solution components that would prevent a solution component from being deleted. 
+Retrieves a collection of dependency records that describe any solution components that would prevent a solution component from being deleted.
+
+### Example
+```JavaScript
+var request = WebApiClient.Requests.RetrieveDependenciesForDeleteRequest
+    .with({
+        urlParams: {
+            ObjectId: "31089fd8-596a-47be-9c9c-3ff82c7a8f8c", // in our case, this is the value of the plugintypeid
+            ComponentType: 90 // 90 is 'plugintype'
+        }
+    });
+
+WebApiClient.Execute(request)
+.then(function(response){
+        // Process response
+    })
+    .catch(function(error) {
+        // Handle error
+    });
 ## [RetrieveDependenciesForUninstall](https://msdn.microsoft.com/en-us/library/mt607791.aspx)
 Retrieves a list of the solution component dependencies that can prevent you from uninstalling a managed solution. 
 ## [RetrieveDependentComponents](https://msdn.microsoft.com/en-us/library/mt593045.aspx)
