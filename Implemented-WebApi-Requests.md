@@ -122,6 +122,24 @@ WebApiClient.Execute(request)
 Retrieves a list of the solution component dependencies that can prevent you from uninstalling a managed solution. 
 ## [RetrieveDependentComponents](https://msdn.microsoft.com/en-us/library/mt593045.aspx)
 Retrieves a list dependencies for solution components that directly depend on a solution component. 
+### Example
+```JavaScript
+var request = WebApiClient.Requests.RetrieveDependentComponentsRequest
+    .with({
+        urlParams: {
+            ObjectId: "31089fd8-596a-47be-9c9c-3ff82c7a8f8c", // in our case, this is the value of the plugintypeid
+            ComponentType: 90 // 90 is 'plugintype'
+        }
+    });
+
+WebApiClient.Execute(request)
+.then(function(response){
+        // Process response
+    })
+    .catch(function(error) {
+        // Handle error
+    });
+```
 ## [RetrieveDeploymentLicenseType](https://msdn.microsoft.com/en-us/library/mt593056.aspx)
 Retrieves the type of license for a deployment of Microsoft Dynamics 365. 
 ## [RetrieveDeprovisionedLanguages](https://msdn.microsoft.com/en-us/library/mt607656.aspx)
