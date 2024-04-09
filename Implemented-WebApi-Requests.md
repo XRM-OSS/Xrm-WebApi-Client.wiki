@@ -212,9 +212,9 @@ Below code can be used when being on the form of an account record and pasting f
 ```JavaScript
 var request = WebApiClient.Requests.RetrievePrincipalAccessRequest.with({
     entityName: "systemuser", 
-    entityId: frames[0].Xrm.Page.context.getUserId().replace("{","").replace("}",""), 
+    entityId: Xrm.Page.context.getUserId().replace("{","").replace("}",""), 
     urlParams: { 
-        Target:'{"@odata.id":"accounts(' + frames[0].Xrm.Page.data.entity.getId().replace("{","").replace("}","") + ')"}' 
+        Target:'{"@odata.id":"accounts(' + Xrm.Page.data.entity.getId().replace("{","").replace("}","") + ')"}' 
     }
 });
 
