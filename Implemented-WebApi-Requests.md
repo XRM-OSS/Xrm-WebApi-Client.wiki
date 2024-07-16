@@ -95,6 +95,19 @@ Retrieves the top-ten articles about a specified product from the knowledge base
 Retrieves the top-ten articles about a specified subject from the knowledge base of articles for your organization. 
 ## [RetrieveCurrentOrganization](https://msdn.microsoft.com/en-us/library/mt608120.aspx)
 Retrieve information about the current organization. 
+
+### Example
+```JavaScript
+var request = WebApiClient.Requests.RetrieveCurrentOrganizationRequest.with({ urlParams: { AccessType: "Microsoft.Dynamics.CRM.EndpointAccessType'Internet'" } });
+
+WebApiClient.Execute(request)
+.then(function(response){
+        // Process response
+    })
+    .catch(function(error) {
+        // Handle error
+    });
+```
 ## [RetrieveDataEncryptionKey](https://msdn.microsoft.com/en-us/library/mt608110.aspx)
 Retrieves the data encryption key value. 
 ## [RetrieveDependenciesForDelete](https://msdn.microsoft.com/en-us/library/mt607985.aspx)
