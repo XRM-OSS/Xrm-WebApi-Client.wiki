@@ -624,6 +624,29 @@ const closeRequest = context.WebApiClient.Requests.CloseIncidentRequest.with({
 ```
 ## [CloseQuote](https://msdn.microsoft.com/en-us/library/mt607685.aspx)
 Closes a quote. 
+
+Example:
+
+```javascript
+var request = WebApiClient.Requests.CloseQuoteRequest
+    .with({
+        payload: {
+            QuoteClose: {
+                "quoteid@odata.bind": "quotes(your-quote-id)",
+                "@odata.type": "Microsoft.Dynamics.CRM.quoteclose"
+            },
+            Status: 3
+        }
+    });
+
+WebApiClient.Execute(request)
+    .then(function(response){
+        // Process response
+    })
+    .catch(function(error) {
+        // Handle error
+    });
+```
 ## [CompoundUpdateDuplicateDetectionRule](https://msdn.microsoft.com/en-us/library/mt608088.aspx)
 Updates a duplicate rule (duplicate detection rule) and its related duplicate rule conditions. 
 ## [ConvertOwnerTeamToAccessTeam](https://msdn.microsoft.com/en-us/library/mt607749.aspx)
