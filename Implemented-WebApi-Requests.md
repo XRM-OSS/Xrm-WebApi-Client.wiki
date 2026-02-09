@@ -240,6 +240,23 @@ WebApiClient.Execute(request)
 
 ## [RetrievePrincipalAttributePrivileges](https://msdn.microsoft.com/en-us/library/mt607755.aspx)
 Retrieves all the secured attribute privileges a user or team has through direct or indirect (through team membership) associations with the FieldSecurityProfile entity. 
+
+### Example
+Below code can be used when being on the form of an account record and pasting first WebApiClient and then this example into the browser console:
+
+```JavaScript
+var request = WebApiClient.Requests.RetrievePrincipalAttributePrivilegesRequest.with({
+    entityName: "systemuser", 
+    entityId: Xrm.Page.context.getUserId().replace("{","").replace("}","")
+});
+
+
+WebApiClient.Execute(request)
+.then(function(result){
+    console.log(result);
+});
+```
+
 ## [RetrievePrincipalSyncAttributeMappings](https://msdn.microsoft.com/en-us/library/mt593098.aspx)
 For internal use only.
 ## [RetrievePrivilegeSet](https://msdn.microsoft.com/en-us/library/mt622426.aspx)
